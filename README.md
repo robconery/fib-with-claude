@@ -6,6 +6,10 @@ Fibonacci is the rule everyone learns and then forgets about. Add the last two n
 
 So that's what this is. Not a math textbook. Not a library you'd npm install. A short walk through three of the most beautiful things hiding inside one tiny rule.
 
+## The Video
+
+You can see the whole video here: https://youtu.be/J3C0Vv4AP3Y. If you want to join my community that's pushing the edges of what's possible with agentic code, [come on over](https://ai.bigmachine.io).
+
 ## 🔭 The three angles
 
 1. **Pisano periods** in `lib/pisano/`. An infinite sequence gets forced into a finite loop the moment you look at it through any modulus. Pigeonhole principle, applied with a smirk.
